@@ -6,8 +6,7 @@
 | [AS1337](https://www.mouser.com/datasheet/2/588/AS1337_Datasheet_EN_v1-948084.pdf)      | AMS               | Buck Boost    | ?             | ?              | ?                 | ?               | ?       | ?        | ?    |
 | LTC3530        | Linear Technology | Buck Boost    | 1.8-5.5V      | 1.8-5.25V      | 700uA             | 2               | ?         | ?        | ?    |
 | ADP2503        | Analog Devices    | Buck Boost    | ?             | ?              | ?                 | ?               | ?         | ?        | ?    |
-| TPS63001DRCR   | Texas Instruments | Buck Boost    | 1.8-5.5V      | ?              |40 uA              | 1.8A            | VSON-10   | LCSC     | 
-
+| TPS63001DRCR   | Texas Instruments | Buck Boost    | 1.8-5.5V      | ?              |40 uA              | 1.8A            | VSON-10   | LCSC     | |
 | TPS63020       | Texas Instruments | Buck Boost    | 1.8-5.5V      | ?              | 50 uA             | 2-3A            | VSON-14   | JLCPCBA  | 0.70 |
 | TPS63802       | Texas Instruments | Buck Boost    | ?             | ?              | ?                 | ?               | ?         | ?        | ?    |
 | REG710NA-3/250 | Texas Instruments | Buck Boost    | 1.8-5.5V      | 3V             | 65uA              | 60 mA           | SOT-23(6) | ?        | ?    |
